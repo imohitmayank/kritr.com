@@ -1,7 +1,7 @@
 ---
 title: Privacy Policy - MyLabStory
-effectiveDate: June 6, 2026
-description: Read the MyLabStory Privacy Policy covering how we collect, use, store, share, and protect your personal and health data, including OpenAI processing for document analysis and AI chat.
+effectiveDate: December 29, 2026
+description: Read the MyLabStory Privacy Policy covering how we collect, use, store, share, and protect your personal and health data, including AI processing for document analysis, AI chat, and voice.
 intro: This Privacy Policy explains how MyLabStory, a product operated under the Kritr brand by AI Brainiacs, collects, uses, stores, and protects your information when you use the MyLabStory mobile application, website, and related services. By accessing or using the Service, you acknowledge that you have read and understood this Privacy Policy and our Terms of Use.
 ---
 
@@ -19,7 +19,7 @@ This Privacy Policy applies to:
 Some terms we use in this policy:
 
 - **"Personal Data"** means any information that identifies or relates to you as an individual
-- **"Health Data"** means personally identifiable information about your health, lab results, biomarkers, and medical records that you upload or that is extracted through the Service
+- **"Health Data"** means personally identifiable information about your health, lab results, biomarkers, medications, and medical records that you upload or that is extracted through the Service
 - **"Anonymized Data"** means data from which personally identifiable information has been removed such that it can no longer be used to identify an individual
 - **"Aggregated Data"** means data combined across multiple individuals in summary form. Aggregated Data is considered anonymized and is no longer Personal Data
 
@@ -29,8 +29,8 @@ Some terms we use in this policy:
 
 We may collect Personal Data from:
 
-- **You directly**, when you create an account, upload lab reports, enter health information, complete your profile, send messages through the AI chat assistant, or contact us
-- **Automated processing**, when AI systems extract biomarker data from documents you upload or retrieve relevant health data to answer your chat questions
+- **You directly**, when you create an account, upload lab reports or prescriptions, enter health information, add medications or log doses, complete your profile, send messages or speak to the AI chat assistant, or contact us
+- **Automated processing**, when AI systems extract biomarker and medication data from documents you upload or retrieve relevant health data to answer your chat questions
 - **Automatic data collection** through device identifiers, analytics events, and similar technologies when you use the App
 - **Third-party platforms**, if you sign in through a third-party service such as Google or Apple, or when you subscribe through an app store
 
@@ -43,7 +43,9 @@ We may collect the following types of Personal Data:
 - **Account information** such as your name, email address, and password
 - **Profile data** such as date of birth, gender, and family member profiles
 - **Health Data** including lab report files such as PDFs, JPEGs, and PNG images, extracted biomarker values, health summaries, trend data, and notes you add to your records
+- **Medication data** including the medications you add or accept from a prescription, their strength, dose, schedule, start and end dates, and what they are for when a prescription says so, the amount you have left, and the doses you mark as taken or skipped
 - **AI chat data** including your chat messages and conversation history within the App
+- **Voice data**, if you use voice in chat, including the audio recorded while the microphone is on and how much voice time you use. MyLabStory does not keep the audio
 - **Payment and transaction data** necessary to process your subscription, including billing information and transaction history. We do not have direct access to your payment card numbers. Payments are processed by app stores such as Apple or Google, or by third-party payment processors
 - **Communications** that you send to us, including support messages, feedback, and reviews
 - **Device data** such as your device type, operating system, app version, and general location information such as country or region
@@ -60,7 +62,8 @@ We use Personal Data for the following purposes:
 - Provide, operate, and improve the Service
 - Process your lab report uploads and extract biomarker data using AI
 - Generate health summaries, insights, and trend visualizations
-- Power the AI chat assistant and respond to your questions about your health data
+- Show your medication list and dose log, send the reminders and refill notices you turn on, and show today's doses in the Home Screen widget
+- Power the AI chat assistant and respond to your typed or spoken questions about your health data
 - Create and manage your account and profiles
 - Provide customer support and respond to your inquiries
 - Customize your experience based on your usage and preferences
@@ -107,6 +110,7 @@ We may share your Personal Data with the following categories of recipients:
 
 - **Cloud infrastructure providers** that host and process data on our behalf using secure servers. These providers do not use your Personal Data for any purpose other than providing their services to us
 - **Analytics providers** that help us understand how the Service is used, in aggregated and anonymized form
+- **Service monitoring providers** that help us check that the Service and its AI features work correctly, as described below
 - **Payment processors and app stores** such as Apple and Google that handle billing and subscription management. We do not share your Health Data with payment providers
 - **Customer support platforms** that help us manage and respond to support requests. We limit the data shared with these platforms to what is necessary to resolve your inquiry
 - **Marketing communications providers** that help us deliver email and other communications. We will never share your Health Data with marketing providers
@@ -117,43 +121,70 @@ We may share your Personal Data with the following categories of recipients:
 
 We may share Aggregated Data or Anonymized Data derived from your usage of the Service with partners, researchers, or other third parties. Such data is no longer Personal Data and cannot be used to identify you.
 
-### OpenAI (AI Processing)
+### AI Processing
 
-MyLabStory uses **OpenAI, LLC** ("OpenAI"), a third-party AI provider, to power document analysis and the AI chat assistant. Data is sent to OpenAI using OpenAI's API when you use these features.
+MyLabStory uses a third-party AI provider to power document analysis and the AI chat assistant. Data is sent to the provider's API when you use these features.
+
+To ask which AI, speech, or monitoring providers we use today, contact us at **mylabstory@kritr.com**.
 
 **Document upload**
 
-**What we send to OpenAI**
+**What we send to our AI provider**
 
-- Your uploaded lab report files (PDF, JPEG, or PNG)
+- Your uploaded files, such as lab reports and prescriptions (PDF, JPEG, or PNG)
 - Text extracted from those documents during processing
 
 **Why we send it**
 
-- To extract biomarker values and other health data from your documents
+- To extract biomarker values, medications, and other health data from your documents
 - To classify document type and date
 - To generate document summaries
 
 **AI chat**
 
-**What we send to OpenAI**
+**What we send to our AI provider**
 
 - Your chat messages
-- Relevant health data retrieved to answer your questions, such as biomarker values, biomarker history, and document metadata (for example, document names, types, and dates). This may include health data from family member profiles you manage through the Service when relevant to your question
+- Relevant health data retrieved to answer your questions, such as biomarker values, biomarker history, your medication list (names, strengths, doses, schedules, dates, and what they are for), and document metadata (for example, document names, types, and dates). This may include health data from family member profiles you manage through the Service when relevant to your question
 
 **Why we send it**
 
 - To generate AI assistant responses to your questions about your health data
 
-**How OpenAI uses your data**
+**How our AI provider uses your data**
 
-OpenAI processes this data **only to provide the features you request**. Under OpenAI's API data usage policies at the time of processing, content submitted through the API is **not used to train OpenAI's models unless otherwise disclosed by OpenAI**. OpenAI does not use your Health Data for advertising.
+Our AI provider processes this data **only to provide the features you request**. Under its API data usage policies at the time of processing, content submitted through the API is **not used to train its models unless it discloses otherwise**. It does not use your Health Data for advertising.
 
-For more information, see OpenAI's Privacy Policy at https://openai.com/policies/privacy-policy/
-
-By using document analysis or AI chat features, you consent to MyLabStory sharing the data described above with OpenAI for these purposes, as also described in our Terms of Use.
+By using document analysis or AI chat features, you consent to MyLabStory sharing the data described above with our AI provider for these purposes, as also described in our Terms of Use.
 
 ---
+
+### Voice in Chat
+
+Voice is optional and may not be available in every version of the App. The App asks for your permission the first time you use it.
+
+**What we send to our speech provider**
+
+- The audio recorded while the microphone is on
+- The text of answers that are read aloud, which can include your Health Data
+
+**Why we send it**
+
+- To turn your speech into text
+- To read answers aloud
+
+MyLabStory does not keep the audio. Our speech provider handles what we send under its own terms. The questions you ask by voice become chat messages, and we handle them like any other chat message.
+
+By using voice, you consent to MyLabStory sharing the data described above with our speech provider for these purposes.
+
+### Service Monitoring
+
+We use service monitoring providers to check and improve our AI features and to store technical logs. They can receive:
+
+- The content sent to and returned by our AI features, such as document content, chat messages, and the health data used to answer you
+- An account identifier, your email address, and app errors
+
+We use these providers only to run, secure, and improve the Service.
 
 ## 6. Data Storage, Security, and Retention
 
@@ -162,6 +193,10 @@ By using document analysis or AI chat features, you consent to MyLabStory sharin
 We store your data using secure cloud infrastructure with encryption in transit and at rest. We employ administrative, technical, and organizational security measures designed to protect your Personal Data, including access controls, audit logging, and secure data processing pipelines.
 
 However, no system can be guaranteed to be completely secure. You are responsible for maintaining the confidentiality of your account credentials.
+
+### Reminders and Widget on Your Phone
+
+Medication reminders are off until you turn them on. They are scheduled on your phone and can show a medication's name and dose on your lock screen. The app also keeps a copy of upcoming doses on your phone for the Home Screen widget, and clears it when you sign out.
 
 ### Retention
 
@@ -176,7 +211,7 @@ When the retention period expires, we delete or anonymize the data. To determine
 
 We retain AI chat history for as long as your account is active or as needed to provide the Service. When you delete your account, we delete your chat history along with your other Personal Data, subject to any legal retention requirements.
 
-Data sent to OpenAI for processing is handled according to OpenAI's policies and our agreements with OpenAI. We do not control OpenAI's internal retention practices for API requests.
+Data sent to our AI and speech providers for processing is handled according to their policies and our agreements with them. We do not control their internal retention practices for API requests.
 
 ### Subscription Data
 
@@ -194,7 +229,7 @@ Subject to applicable law, you have the following rights regarding your Personal
 - **Portability**: You may request a copy of your Personal Data in a machine-readable format, or request that we transmit it to another service where technically feasible
 - **Objection**: You may object to the processing of your Personal Data for certain purposes, including direct marketing
 - **Restriction**: You may request that we restrict further processing of your Personal Data in certain circumstances
-- **Withdrawal of Consent**: Where processing is based on your consent, including consent to share Health Data with OpenAI for AI features, you may withdraw that consent at any time. This may affect your ability to use certain features of the Service
+- **Withdrawal of Consent**: Where processing is based on your consent, including consent to share Health Data with our AI and speech providers for AI and voice features, you may withdraw that consent at any time. This may affect your ability to use certain features of the Service
 - **Complaint**: You have the right to lodge a complaint with the relevant data protection authority in your jurisdiction
 
 To exercise any of these rights, please contact us at **mylabstory@kritr.com**. We may need to verify your identity before processing your request. We will respond within a reasonable timeframe as required by applicable law.
@@ -237,7 +272,7 @@ If you believe a child may have created an account or provided Personal Data to 
 
 The Service may contain links to or integrate with third-party websites, services, or platforms, such as sign-in providers, app stores, or payment processors. We are not responsible for the privacy practices of those third parties.
 
-OpenAI is a data processor we use to deliver AI features, as described in Section 5. Other third-party integrations are separate from OpenAI processing.
+Our AI and speech providers are data processors we use to deliver AI and voice features, as described in Section 5. Other third-party integrations are separate from that processing.
 
 We encourage you to review the privacy policies of any third-party services you access through or in connection with MyLabStory.
 
@@ -250,6 +285,7 @@ MyLabStory is a **health data management tool**, not a medical device.
 - It does not diagnose, treat, cure, or prevent any disease
 - It is not certified as a clinical decision support system
 - AI-generated insights, summaries, and chat responses are for informational purposes only
+- It does not suggest doses or check for drug interactions, and a medication reminder may not always arrive
 - Always consult a licensed medical professional before making any health decisions
 
 Your use of the Service does not create a doctor-patient or any other healthcare provider relationship.

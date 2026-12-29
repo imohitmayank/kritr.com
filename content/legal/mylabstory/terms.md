@@ -1,7 +1,7 @@
 ---
 title: Terms of Use - MyLabStory
-effectiveDate: June 6, 2026
-description: Read the MyLabStory Terms of Use, including medical disclaimers, OpenAI processing, AI chat, subscriptions, and liability limits.
+effectiveDate: December 29, 2026
+description: Read the MyLabStory Terms of Use, including medical disclaimers, AI processing, AI chat, subscriptions, and liability limits.
 intro: These Terms of Use govern your access to and use of the MyLabStory mobile application, website, and related services (the "Service"). By accessing or using the Service, including uploading lab reports and using the AI chat assistant, you agree to be bound by these Terms and our Privacy Policy. If you do not agree, do not use the Service.
 ---
 
@@ -9,10 +9,11 @@ intro: These Terms of Use govern your access to and use of the MyLabStory mobile
 
 MyLabStory is a product operated under the brand **Kritr**, which is owned and operated by **AI Brainiacs**. MyLabStory is a personal health data management app that allows you to:
 
-- Upload and store medical lab reports
-- Extract and analyze biomarker data using AI
+- Upload and store medical lab reports and prescriptions
+- Extract and analyze biomarker and medication data using AI
 - View trends and insights over time
-- Ask questions about your health data through an AI chat assistant
+- Ask questions about your health data through an AI chat assistant, by typing or, where available, by voice
+- Keep a medication list, log doses, and set optional reminders
 - Manage personal and family health records
 
 By using the Service, you acknowledge that **MyLabStory is not a laboratory, hospital, clinic, or healthcare provider** and does not provide medical, laboratory, or clinical services.
@@ -24,6 +25,8 @@ The Service is intended for **informational and organizational purposes only**.
 Information you receive through the app, including AI-generated summaries, biomarker extractions, trends, and chat responses, is **for informational and organizational purposes only**. It is **not medical advice** and is not intended to diagnose, prevent, monitor, treat, or alleviate any disease or medical condition, or to substitute for care from a licensed healthcare professional.
 
 **Always consult a qualified healthcare provider** before making health decisions. Your use of the app does not create a doctor-patient or provider-patient relationship.
+
+The medication features help you keep your own record. MyLabStory **does not recommend medications or doses and does not check for drug interactions**. Follow the instructions of your doctor or pharmacist, and do not start, stop, or change a medication based on the app.
 
 You acknowledge that reliance on any information provided through the Service is at your own risk.
 
@@ -61,8 +64,8 @@ You agree to:
 
 You may upload:
 
-- Lab reports such as PDFs, JPEGs, and PNG images
-- Health-related data including biomarkers and notes
+- Lab reports and prescriptions such as PDFs, JPEGs, and PNG images
+- Health-related data including biomarkers, medications, dose logs, and notes
 - Profile information
 
 When you upload lab reports or other health documents, you confirm that you have the right to upload them and that the information is accurate to the best of your knowledge.
@@ -71,37 +74,41 @@ You **retain ownership** of your data.
 
 ### 6.2 License to Us
 
-You grant MyLabStory a **limited license** to store, process, and analyze your health data to provide summaries, biomarker extraction, trends, AI chat, and related features, as described in these Terms and our Privacy Policy.
+You grant MyLabStory a **limited license** to store, process, and analyze your health data to provide summaries, biomarker and medication extraction, trends, medication tracking and reminders, AI chat, voice, and related features, as described in these Terms and our Privacy Policy.
 
-This includes processing via AI systems, including third-party AI providers described below.
+This includes processing via AI systems, including third-party AI and speech providers described below.
 
-You are responsible for reviewing extracted biomarker values and report information before relying on them. OCR and AI processing may introduce errors.
+You are responsible for reviewing extracted biomarker values, medications, and report information before relying on them. OCR and AI processing may introduce errors.
 
-## 7. Third-Party AI Processing (OpenAI)
+## 7. Third-Party AI Processing
 
-MyLabStory uses **OpenAI, LLC** ("OpenAI"), a third-party AI provider, to power document analysis and the AI chat assistant. Data is sent to OpenAI using OpenAI's API.
+MyLabStory uses a third-party AI provider to power document analysis and the AI chat assistant. Data is sent to the provider's API when you use these features. Section 5 of our Privacy Policy explains what is shared and how to ask which providers we use.
 
-When you upload documents or use the AI chat assistant, we share Health Data with OpenAI as described in our Privacy Policy, including uploaded lab report files, extracted text, chat messages, and relevant biomarker and document context needed to answer your questions.
+When you upload documents or use the AI chat assistant, we share Health Data with our AI provider as described in our Privacy Policy, including uploaded lab report and prescription files, extracted text, chat messages, and relevant biomarker, medication, and document context needed to answer your questions.
 
-OpenAI processes this data **only to provide the features you request**. Under OpenAI's API data usage policies at the time of processing, content submitted through the API is **not used to train OpenAI's models unless otherwise disclosed by OpenAI**. OpenAI does not use your Health Data for advertising.
+Our AI provider processes this data **only to provide the features you request**. Under its API data usage policies at the time of processing, content submitted through the API is **not used to train its models unless it discloses otherwise**. It does not use your Health Data for advertising.
 
-For more information, see OpenAI's Privacy Policy at https://openai.com/policies/privacy-policy/
+If you use voice in chat, we send the audio recorded while the microphone is on, and the text of answers read aloud, to a third-party speech provider. It turns your speech into text and reads answers aloud. The text of answers can include your Health Data. MyLabStory does not keep the audio.
 
-By using the Service, you consent to MyLabStory sharing the data described above with OpenAI for these purposes.
+By using the Service, you consent to MyLabStory sharing the data described above with our AI provider and, if you use voice, our speech provider for these purposes.
 
 ## 8. AI and Accuracy
 
 The Service uses artificial intelligence and automated processing to extract data from documents through OCR, generate summaries and insights, identify trends, and respond to chat messages.
 
-**AI outputs may be incomplete or incorrect.** Extracted biomarkers, summaries, and chat responses should be **independently verified** with your healthcare provider.
+**AI outputs may be incomplete or incorrect.** Extracted biomarkers, medications, summaries, and chat responses should be **independently verified** with your healthcare provider.
 
 The AI assistant generates responses automatically and may produce inaccurate, incomplete, or outdated information. AI responses should not be treated as professional medical advice.
+
+Speech recognition can mishear you, including medication names and numbers. Check the text of what you said before relying on an answer.
 
 MyLabStory is a support tool, not a clinical decision system, and is **not certified as a medical device**.
 
 ## 9. Limitations
 
 Lab reports you upload may not reflect your complete health picture and may omit tests relevant to you. The app does not guarantee that processing will capture every value or nuance in your documents. The AI chat assistant may not have access to your full medical history.
+
+Reminders and refill notices are a convenience. They may be late or may not arrive, for example if notifications are off, your phone is off, or your schedule is out of date. Do not rely on them as your only way to remember a medication.
 
 ## 10. Privacy
 
@@ -141,9 +148,9 @@ You agree not to:
 
 ## 13. Other Third Parties
 
-In addition to OpenAI, the app may reference or link to other third-party content or services, such as sign-in providers, app stores, or payment processors. MyLabStory may also use cloud storage providers and analytics tools to operate the platform.
+In addition to our AI and speech providers, the app may reference or link to other third-party content or services, such as sign-in providers, app stores, or payment processors. MyLabStory may also use cloud storage providers, analytics tools, and service monitoring tools to operate the platform.
 
-We are not responsible for third-party websites, policies, or information outside the OpenAI processing described above. Your data may be processed by these other providers solely to deliver the Service.
+We are not responsible for third-party websites, policies, or information outside the AI and voice processing described above. Your data may be processed by these other providers solely to deliver the Service.
 
 ## 14. Intellectual Property
 
